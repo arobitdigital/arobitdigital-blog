@@ -1,0 +1,11 @@
+
+title: Arobit Digital Blog
+description: Insights on digital transformation, ERP, CRM, software development, technology and business growth.
+
+url: "https://arobitdigital.github.io"
+baseurl: "/arobitdigital-blog"
+
+theme: minima
+
+markdown: kramdown
+permalink: /:categories/:title/
